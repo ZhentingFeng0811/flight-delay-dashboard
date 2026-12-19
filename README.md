@@ -22,12 +22,12 @@ streamlit run flight_dashboard.py
 
 ## 数据集说明
 
--数据集名称：2015 Flight Delays and Cancellations（Kaggle 公开数据）
--包含月份、出发机场、起飞时间、到达延误等字段。
--原始数据文件较大，未上传至本仓库，请自行下载数据集，放到项目目录后运行。
--代码内置随机采样，防止内存溢出。
--本项目仅用于数据分析学习练习与研究。
--原始数据集下载链接：https://www.kaggle.com/datasets/usdot/flight-delays
+- 数据集名称：2015 Flight Delays and Cancellations（Kaggle 公开数据）
+- 包含月份、出发机场、起飞时间、到达延误等字段。
+- 原始数据文件较大，未上传至本仓库，请自行下载数据集，放到项目目录后运行。
+- 代码内置随机采样，防止内存溢出。
+- 本项目仅用于数据分析学习练习与研究。
+- 原始数据集下载链接：https://www.kaggle.com/datasets/usdot/flight-delays
 
 ## 后续拓展计划
 
